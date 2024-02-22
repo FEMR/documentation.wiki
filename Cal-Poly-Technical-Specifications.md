@@ -1,4 +1,4 @@
-Cal Poly Documentation
+### Documentation from Cal Poly Software Engineering Capstone Projects
 
 ## 2020-2021
 
